@@ -1,0 +1,8 @@
+build/
+main
+*.exe
+*.o
+*.out
+fitness.csv
+*.pgm
+.DS_Store
